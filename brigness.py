@@ -25,12 +25,12 @@ plt.axis("off")
 
 plt.subplot(1,3,2)
 plt.imshow(tambah)
-plt.title("Lebih Terang")
+plt.title("Lebih Terang Brigness")
 plt.axis("off")
 
 plt.subplot(1,3,3)
 plt.imshow(kurangi)
-plt.title("Lebih Gelap")
+plt.title("Lebih Gelap Darkness")
 plt.axis("off")
 
 plt.show()
