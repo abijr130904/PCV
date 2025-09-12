@@ -2,15 +2,14 @@ import cv2
 import matplotlib.pyplot as plt
 
 # Membaca gambar
-img = cv2.imread('images/kucing.jpg')  # Membaca gambar
-img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)  # Konversi dari BGR ke RGB agar matplotlib menampilkan warna benar
+img = cv2.imread('images/kucing.jpg')
+img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
 
 # Horizontal flip
-horizontal_flip = cv2.flip(img, 1)  # 1 = horizontal
+horizontal_flip = cv2.flip(img, 1)
 # Vertical flip
-vertical_flip = cv2.flip(img, 0)    # 0 = vertical
+vertical_flip = cv2.flip(img, 0)
 
-# Menampilkan gambar
 plt.figure(figsize=(12, 6))
 
 plt.subplot(1, 3, 1)
